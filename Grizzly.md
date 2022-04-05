@@ -12,7 +12,7 @@ There are currently two ways to use your Grizzly:
 
 ## Why Can't I Just Put Gravel In?
 
-The short answer is because then you could just re-feed the gravel until it was all sand and I don't want that.  The medium answer is because I have plans to provide a Gravel Mill which works a lot like the Basalt Crusher and actually crushes Gravel into Sand 1:1 but it will be more expensive and nobody would use it.  The long answer is crushed gravel comes in all sizes and sorting it by size will only give a little bit of sand so it's not very realistic to use a sorting tool like a Grizzly and magically get all sand ([see also](https://github.com/gniftygnome/basalt-crusher/wiki/Making-Gravel-and-Sand)...
+The short answer is because then you could just re-feed the gravel until it was all sand and I don't want that.  The medium answer is because I have plans to provide a Gravel Mill which works a lot like the Basalt Crusher and actually crushes Gravel into Sand 1:1 but it will be more expensive and nobody would use it.  The long answer is crushed gravel comes in all sizes and sorting it by size will only give a little bit of sand so it's not very realistic to use a sorting tool like a Grizzly and magically get all sand ([see also](https://github.com/gniftygnome/basalt-crusher/wiki/Making-Gravel-and-Sand))...
 
 ## Input and Output
 
