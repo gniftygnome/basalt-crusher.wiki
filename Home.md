@@ -8,4 +8,5 @@ Welcome to the basalt-crusher wiki!
 * [Gravel Mill](https://github.com/gniftygnome/basalt-crusher/wiki/Gravel-Mill)
 
 ## Pics
-coming soon
+* [Making Gravel and Sand](https://github.com/gniftygnome/basalt-crusher/wiki/Making-Gravel-and-Sand)
+* more coming soon
