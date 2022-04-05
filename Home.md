@@ -5,6 +5,7 @@ Welcome to the basalt-crusher wiki!
 ## Blocks
 * [Basalt Crusher](https://github.com/gniftygnome/basalt-crusher/wiki/Basalt-Crusher)
 * [Grizzly](https://github.com/gniftygnome/basalt-crusher/wiki/Grizzly)
+* [Gravel Mill](https://github.com/gniftygnome/basalt-crusher/wiki/Gravel-Mill)
 
 ## Pics
 coming soon
