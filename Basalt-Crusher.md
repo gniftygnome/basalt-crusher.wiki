@@ -1,5 +1,7 @@
 # Basalt Crusher block
 
+![basalt_crusher](https://github.com/gniftygnome/basalt-crusher/blob/master/images/Basalt_Crusher_small.png)
+
 The titular block of the mod, each Basalt Crusher is a paragon of virtue and champion of the mining class!  The Basalt Crusher takes in any kind of basalt block and crushes it into gravel between its armored jaws.  Mined a lot of Nether tunnels lately and have too much basalt?  Now you can turn it to gravel to drop into your least favorite lava ocean.  Sorry though; the Basalt Crusher doesn't eat Soul Soil...
 
 When the Basalt Crusher has jaw liners installed, it will have teeth.  When it is crushing, its eyes will light up with glee.
