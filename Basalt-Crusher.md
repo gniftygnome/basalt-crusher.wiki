@@ -13,9 +13,12 @@ Presently accepted as Basalt:
 * Basalt Pillar
 * Smooth Basalt
 
+Planned:
+* Terrestria:  Volcanic Rock -> Black Sand
+
 ## Jaw Liners
 
-Crushing basalt is hard on the teeth.  Jaw Liners allow the Basalt Crusher to crush with impunity, but the wear down just like a pickaxe would.  Jaw Liners are available in Iron, Diamond, and Netherite varieties.  The Netherite Jaw Liner can be crafted directly, or upgraded from a Diamond Jaw Liner.
+Crushing basalt is hard on the teeth.  Jaw Liners allow the Basalt Crusher to crush with impunity, but they wear down just like a pickaxe would.  Jaw Liners are available in Iron, Diamond, and Netherite varieties.  The Netherite Jaw Liner can be crafted directly, or upgraded from a Diamond Jaw Liner.
 
 You can also enchant Jaw Liners to improve their prowess.  Currently supported enchantments:
 * Unbreaking:  This works just like on your other tools.  It can greatly improve the life expectancy of a Jaw Liner.
