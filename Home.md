@@ -3,7 +3,7 @@
 Welcome to the basalt-crusher wiki!
 
 ## Blocks
-* Basalt Crusher
+* [Basalt Crusher]
 * Grizzly
 
 ## Pics
