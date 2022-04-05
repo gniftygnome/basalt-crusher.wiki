@@ -23,4 +23,4 @@ Crushing basalt is hard on the teeth.  Jaw Liners allow the Basalt Crusher to cr
 You can also enchant Jaw Liners to improve their prowess.  Currently supported enchantments:
 * Unbreaking:  This works just like on your other tools.  It can greatly improve the life expectancy of a Jaw Liner.
 * Efficiency:  One or both jaw liners can be enchanted.  You get the average level, rounded down.  Crushing can be sped up considerably.
-
+* Mending:  You can enchant jaw liners with mending and repair them at your favorite XP farm...
