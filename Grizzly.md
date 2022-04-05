@@ -15,3 +15,9 @@ The short answer is because then you could just re-feed the gravel until it was 
 ## Input and Output
 
 If placed below a Basalt Crusher, the Grizzly will acquire any Gravel produced by the Basalt Crusher and separate it into Gravel and Sand.  I may eventually find time to add support for rock crushers from other mods as well.
+
+If feeding Coarse Dirt into the Grizzly, it goes in the top OR the front, which allows you to use a single Grizzly to serve both a Basalt Crusher and a separate feed of Coarse Dirt.  Gravel, which is caught above the screen, can be extracted from the front via a horizontal extractor such as a [Collector](https://github.com/gniftygnome/ductwork) OR from below using a plain old Minecraft Item Hopper.  The fine output (Sand or Dirt) can be extracted from the back, or again if you are limited to Item Hoppers, from below.
+
+## Understanding the Grizzly's Inventory
+
+The Grizzly keeps an internal stockpile of fractional blocks of each of its outputs, which allows it to process any block in its input at any time the corresponding outputs are available.  (If a corresponding output is full, the Grizzly will stop processing until it becomes available again.)  For example, one Gravel block of input will increment the Gravel stockpile by 0.75 and the Sand stockpile by 0.25.  When any stockpile exceeds 1.0 blocks as a result of processing a block, the stockpile is decremented by 1.0 blocks and 1 block is added to the appropriate output slot.  The stockpile levels are provided in the Grizzly's menu, indicated by damage bars.
