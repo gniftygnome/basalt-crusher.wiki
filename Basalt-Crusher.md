@@ -4,6 +4,8 @@ The titular block of the mod, each Basalt Crusher is a paragon of virtue and cha
 
 When the Basalt Crusher has jaw liners installed, it will have teeth.  When it is crushing, its eyes will light up with glee.
 
+See also [one example of jaw crusher design](https://www.911metallurgist.com/blog/jaw-crusher-working-principle).
+
 ## Input and Output
 
 Basalt blocks go in the top, or you can put them in by hand.  Jaw liners go in the sides and you can install them by hand as well, although sometimes it's a bit quirky because of our 16 jaw liner input slot, which has not been approved by the local permit authorities.  Gravel comes out the bottom; you can collect it using a hopper or just take it out yourself for some XP just like a Furnace.
