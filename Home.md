@@ -1,4 +1,4 @@
-![icon](./src/main/resources/assets/basalt-crusher/icon.png)
+![icon](https://raw.githubusercontent.com/gniftygnome/basalt-crusher/master/src/main/resources/assets/basalt-crusher/icon.png)
 
 Welcome to the basalt-crusher wiki!
 
