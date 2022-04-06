@@ -9,7 +9,7 @@ The system can be fully automated, which consists of the following parts:
 
 ## Automating with Hoppers
 
-This is an Item Hopper implementation.  Hoppers cannot pull items horizontally, so the bottom Hopper will receive a mixture of Sand (from the Basalt Crusher's Gravel output) and Dirt (from any Coarse Dirt deposited directly into the Grizzly).  This is a simple and flexible set-up.
+This is an Item Hopper implementation.  Hoppers cannot pull items horizontally, so the bottom Hopper will receive a mixture of Gravel (separated from the Grizzly's inputs), Sand (from the Basalt Crusher's Gravel output), and Dirt (from any Coarse Dirt deposited directly into the Grizzly).  This is a simple and flexible set-up.
 
 ![hopper_version](https://github.com/gniftygnome/basalt-crusher/blob/master/images/Crusher_and_Grizzly_hoppers.png)
 
