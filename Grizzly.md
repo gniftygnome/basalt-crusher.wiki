@@ -2,7 +2,7 @@
 
 ![grizzly](https://github.com/gniftygnome/basalt-crusher/blob/master/images/Grizzly_small.png)
 
-The Grizzly is a mainstay of many types of mining operations.  It is a cheap and efficient way to separate material by size in the mine and at the quarry.  GRIZ brand grizzlies are an inexpensive way to get a little sand out of your crushed gravel or to get back the gravel you accidentally mixed with your dirt (resulting in ~~Grassless~~ Coarse Dirt).
+The Grizzly is a mainstay of many types of mining operations.  It is a cheap and efficient way to separate material by size in the mine and at the quarry.  GRIZ brand grizzlies are an quick and dirty way to get a little sand out of your crushed gravel or to get back the gravel you accidentally mixed with your dirt (resulting in ~~Grassless~~ Coarse Dirt).
 
 See also [industrial grizzlies](https://pitbullscreeners.com/pitbull-pb148-static-grizzly/).  Ours is smaller, with just one cubic meter required footprint!
 
