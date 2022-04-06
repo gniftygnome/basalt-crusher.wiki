@@ -15,6 +15,6 @@ This is an Item Hopper implementation.  Hoppers cannot pull items horizontally, 
 
 # Automating with Ductwork blocks
 
-This implementation uses my Ductwork mod to extract horizontally from the Grizzly, allowing us to receive sorted items.  This is very suitable for tiling to achieve operation at scale without needing to sort the outputs.  However, in this design there is no provision for processing Coarse Dirt.
+This implementation uses my [Ductwork](https://github.com/gniftygnome/ductwork) mod to extract horizontally from the Grizzly, allowing us to receive sorted items.  This is very suitable for tiling to achieve operation at scale without needing to sort the outputs.  However, in this design there is no provision for processing Coarse Dirt.
 
 ![hopper_version](https://github.com/gniftygnome/basalt-crusher/blob/master/images/Crusher_and_Grizzly_ductwork.png)
