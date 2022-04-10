@@ -8,7 +8,7 @@ See also [facts about rod mills](http://www.mine-engineer.com/mining/rodmill.htm
 
 ## Input and Output
 
-Modern rod mills accept coarse material at one end and produce fine material at the other.  Replacement rods may be input at either end depending on the design of the mill.  The system thus designed is a bit complex for Minecraft item movement, so we have simplified it a bit.
+Modern rod mills accept coarse material at one end and produce fine material at the other.  Replacement rods may be input at either end depending on the design of the mill.  The system thus described is a bit complex for Minecraft item movement, so we have simplified it a bit.
 
 Rods for our Gravel Mill, in the form of a complete set called a Mill Rod Charge, are (somehow, magically) inserted from above the mill.  Gravel is inserted at the front face of the mill (the one with a door which prevents sand from spilling out during milling).  Sand produced by the mill can be removed from the back face of the mill.
 
