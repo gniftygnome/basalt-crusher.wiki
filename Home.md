@@ -7,6 +7,9 @@ Welcome to the basalt-crusher wiki!
 * [Grizzly](https://github.com/gniftygnome/basalt-crusher/wiki/Grizzly)
 * [Gravel Mill](https://github.com/gniftygnome/basalt-crusher/wiki/Gravel-Mill)
 
+## Integrations
+* [Terrestria](https://github.com/gniftygnome/basalt-crusher/wiki/Terrestria-Integration)
+
 ## Pics
 * [Making Gravel and Sand](https://github.com/gniftygnome/basalt-crusher/wiki/Making-Gravel-and-Sand)
 * [Automating the Basalt Crusher and Grizzly](https://github.com/gniftygnome/basalt-crusher/wiki/Automating-Basalt-Crusher-with-Grizzly)
