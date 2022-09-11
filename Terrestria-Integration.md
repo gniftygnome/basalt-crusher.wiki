@@ -16,5 +16,5 @@ The Basalt Crusher mod has special integration for Terrestria's Volcanic Rock an
 ## Other Uses for Black Gravel
 
 * Place and break Black Gravel and just like Gravel you may get a different drop.  Instead of Flint, for Black Gravel it is the Obsidian Shard.
-* Nine Obsidian Shards can be gathered into an Obsidian Pile via a crafting table, and the Obsidian Pile can be blasted into a block of Obsidian using the Blast Furnace.
+* Nine Obsidian Shards can be gathered into an Obsidian Pile via a crafting table, and the Obsidian Pile can be blasted into a block of Obsidian using the Blast Furnace (thus obtaining Obsidian without a diamond pickaxe).
 * Obsidian Shards also have uses similar to Flint; they can be used to craft Flint and Steel or Arrows.
