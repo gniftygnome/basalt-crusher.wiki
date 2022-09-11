@@ -5,7 +5,7 @@ The Basalt Crusher mod has special integration for Terrestria's Volcanic Rock an
 
 ## Volcanic Rock
 
-* Volcanic Rock is a basalt!  (Once upon a time, it was named Basalt, but the name was changed when Mojang added their own Basalt...)
+* Volcanic Rock is a basalt!  (Once upon a time, it was named Basalt, but the name was changed when Mojang added their own Basalt...)  Volcanic Islands are made of the stuff, so a great deal may be quarried beneath each Volcanic Island.
 * Black Sand is presumably the result of the ocean slowly breaking down Volcanic Rock into sand.  It can be found on the beaches of Volcanic Islands.
 
 ## Crushing the Volcano
