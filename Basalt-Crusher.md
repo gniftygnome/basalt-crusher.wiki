@@ -16,9 +16,8 @@ Presently accepted as Basalt:
 * Basalt
 * Basalt Pillar
 * Smooth Basalt
-
-Planned:
-* Terrestria:  Volcanic Rock -> Black Sand
+* Terrestria's Volcanic Rock -> Black Gravel (-> Black Sand)
+* [things in the `c:basalts` item tag]
 
 ## Jaw Liners
 
